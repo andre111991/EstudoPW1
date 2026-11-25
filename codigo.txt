@@ -1,0 +1,4 @@
+npm create vue@latest
+
+@tag:nextEditSuggestions
+
