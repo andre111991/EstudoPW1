@@ -2,3 +2,9 @@ npm create vue@latest
 
 @tag:nextEditSuggestions
 
+npm install -g json-server 
+
+Adicionar no package.json
+
+"api": "json-server src/data/db.json --port 3000"
+
