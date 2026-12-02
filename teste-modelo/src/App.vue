@@ -1,4 +1,24 @@
 <script>
+  import { mapActions,mapState} from 'pinia';
+  import {useChallengeStore} from "@/stores/challengeStore"
+
+  export default {
+    name: "App",
+
+    computed: {
+      ...mapState(useChallengeStore,["challenges","listarDesafios","desafiosDesbloqueados","numeroDesafiosDesbloqueados","numeroTotalPontos"]),
+    },
+
+    methods: {
+      ...mapActions(useChallengeStore,["carregarDesafios"]),
+    },
+
+    mounted(){
+        this.carregarDesafios()
+      }
+
+
+  }
 
 
 </script>
